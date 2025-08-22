@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Quiz App</title>
+</head>
+<body>
+  <div class="alert">Alert</div>
+
+  <!-- Control panel: choose topic and test mode -->
+  <div class="control-panel">
+    <div class="topic-group">
+      <label><input type="radio" name="topic" value="js" checked /> JavaScript</label>
+      <label><input type="radio" name="topic" value="html" /> HTML</label>
+      <label><input type="radio" name="topic" value="css" /> CSS</label>
+    </div>
+
+    <label class="test-mode">
+      <input type="checkbox" id="testMode" />
+      Test mode (no immediate feedback)
+    </label>
+
+    <div class="btn startBtn">Start</div>
+  </div>
+
+  <div class="container" aria-live="polite">
+    <h1>Let's play a Quiz Game</h1>
+    <div class="question" role="heading" aria-level="2"></div>
+    <div class="choices" role="list"></div>
+    <button class="btn nextBtn">Next</button>
+    <div class="scoreCard" aria-atomic="true"></div>
+    <div class="timer" aria-hidden="false"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
